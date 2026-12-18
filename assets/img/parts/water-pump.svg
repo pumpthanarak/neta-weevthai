@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="ปั๊มน้ำไฟฟ้า สำหรับ NETA V (ภาพประกอบ)">
+<title>ปั๊มน้ำไฟฟ้า สำหรับ NETA V — ภาพประกอบ WE อะไหล่ NetaV</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7FAFC"/><stop offset="1" stop-color="#E3EAF2"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#DCE3EB"/><stop offset="1" stop-color="#AEBBC9"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9EEF3"/><stop offset=".5" stop-color="#9AA8B8"/><stop offset="1" stop-color="#5E6E82"/></linearGradient>
+<linearGradient id="dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B4D66"/><stop offset="1" stop-color="#0B1F3A"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F0FFFA"/><stop offset=".6" stop-color="#BDF5E2"/><stop offset="1" stop-color="#7FDCC0"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EAF6FF"/><stop offset="1" stop-color="#9CC7E6"/></linearGradient>
+<linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6B7A"/><stop offset="1" stop-color="#B3162B"/></linearGradient>
+<linearGradient id="rubber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A4F57"/><stop offset="1" stop-color="#1C2026"/></linearGradient>
+<linearGradient id="pad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8C8378"/><stop offset="1" stop-color="#5A524A"/></linearGradient>
+<radialGradient id="lamp" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".45" stop-color="#DFF7FF"/><stop offset="1" stop-color="#6F8FB0"/></radialGradient>
+<radialGradient id="shadow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#0B1F3A" stop-opacity=".28"/><stop offset="1" stop-color="#0B1F3A" stop-opacity="0"/></radialGradient>
+<pattern id="fins" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#C9D3DE"/><path d="M0 0V10" stroke="#7D8DA0" stroke-width="3"/></pattern>
+<pattern id="mesh" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="18" height="18" fill="#1E3150"/><rect x="2" y="2" width="11" height="11" rx="2" fill="#0B1F3A"/></pattern>
+<pattern id="pleat" width="22" height="10" patternUnits="userSpaceOnUse"><rect width="22" height="10" fill="#F4F1E6"/><path d="M0 0L11 10L22 0" stroke="#C8BFA2" stroke-width="2" fill="none"/></pattern>
+</defs>
+<rect width="600" height="600" rx="36" fill="url(#bg)"/>
+<circle cx="520" cy="80" r="150" fill="#2EE6A6" opacity=".08"/>
+<ellipse cx="300" cy="478" rx="230" ry="34" fill="url(#shadow)"/>
+
+<rect x="140" y="230" width="210" height="130" rx="50" fill="url(#dark)" stroke="#0B1F3A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M175 245L175 345M215 240L215 350M255 240L255 350" stroke="#5E7290" stroke-width="5"/>
+<circle cx="380" cy="295" r="85" fill="url(#metal)" stroke="#0B1F3A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="380" cy="295" r="34" fill="url(#steel)" stroke="#0B1F3A" stroke-width="3" stroke-linecap="round"/>
+<rect x="355" y="160" width="50" height="60" rx="12" fill="url(#metal)" stroke="#0B1F3A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="460" y="275" width="70" height="40" rx="14" fill="url(#metal)" stroke="#0B1F3A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="95" y="275" width="50" height="40" rx="8" fill="#2EE6A6" stroke="#0B1F3A" stroke-width="3" stroke-linecap="round"/>
+<g font-family="'Noto Sans Thai','Sukhumvit Set','Thonburi',Tahoma,sans-serif">
+<rect x="24" y="24" width="150" height="34" rx="17" fill="#0B1F3A"/>
+<text x="99" y="47" text-anchor="middle" font-size="16" font-weight="700" fill="#2EE6A6">WE อะไหล่ NetaV</text>
+<rect x="24" y="512" width="552" height="64" rx="18" fill="#FFFFFF" stroke="#D5DEE8" stroke-width="2"/>
+<rect x="24" y="512" width="10" height="64" rx="5" fill="#2EE6A6"/>
+<text x="52" y="552" font-size="26" font-weight="700" fill="#0B1F3A">ปั๊มน้ำไฟฟ้า</text>
+<text x="560" y="552" text-anchor="end" font-size="16" fill="#5E6E82">สำหรับ NETA V · ภาพประกอบ</text>
+</g>
+</svg>
