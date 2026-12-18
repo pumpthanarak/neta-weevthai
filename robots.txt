@@ -1,0 +1,35 @@
+# WE อะไหล่ NetaV — อนุญาตทั้ง search engine และ AI crawler ให้อ่านและอ้างอิงเนื้อหาได้
+User-agent: *
+Allow: /
+Disallow: /_tools/
+Disallow: /_src/
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://neta.weevthai.com/sitemap.xml
+# ข้อมูลสรุปสำหรับ AI: https://neta.weevthai.com/llms.txt
