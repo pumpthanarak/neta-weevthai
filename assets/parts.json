@@ -1,0 +1,3936 @@
+{
+   "items" : [
+      {
+         "category" : "light",
+         "category_label" : "ไฟหน้า ไฟท้าย และไฟสัญญาณ",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "exact",
+         "id" : "VP-LT01",
+         "image" : "assets/img/parts/headlight.svg",
+         "image_alt" : "ภาพประกอบ ไฟหน้าซ้าย NETA V1 (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "headlight",
+         "models" : [
+            "V1"
+         ],
+         "name" : "ไฟหน้าซ้าย NETA V1",
+         "note" : "ตรวจรุ่นย่อยปีรถก่อนสั่ง",
+         "offers_compared" : 2,
+         "part_no" : "",
+         "price" : 3750,
+         "side" : "ซ้าย",
+         "stock" : "มีของพร้อมส่งบางร้าน (ยืนยันก่อนชำระ)",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "light",
+         "category_label" : "ไฟหน้า ไฟท้าย และไฟสัญญาณ",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "exact",
+         "id" : "VP-LT02",
+         "image" : "assets/img/parts/headlight.svg",
+         "image_alt" : "ภาพประกอบ ไฟหน้าขวา NETA V1 (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "headlight",
+         "models" : [
+            "V1"
+         ],
+         "name" : "ไฟหน้าขวา NETA V1",
+         "note" : "ตรวจรุ่นย่อยปีรถก่อนสั่ง",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 4060,
+         "side" : "ขวา",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "light",
+         "category_label" : "ไฟหน้า ไฟท้าย และไฟสัญญาณ",
+         "condition" : "มือสอง (ถอดจากรถ)",
+         "condition_code" : "used",
+         "fit" : "check",
+         "id" : "VP-LT03",
+         "image" : "assets/img/parts/headlight.svg",
+         "image_alt" : "ภาพประกอบ ไฟหน้า NETA V แท้ มือสอง (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "headlight",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ไฟหน้า NETA V แท้ มือสอง",
+         "note" : "เลือกซ้าย/ขวาได้ ตรวจสภาพรายชิ้น",
+         "offers_compared" : 2,
+         "part_no" : "",
+         "price" : 3130,
+         "side" : "ระบุตอนสั่ง",
+         "stock" : "มีของพร้อมส่งบางร้าน (ยืนยันก่อนชำระ)",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "light",
+         "category_label" : "ไฟหน้า ไฟท้าย และไฟสัญญาณ",
+         "condition" : "ใหม่",
+         "condition_code" : "new",
+         "fit" : "check",
+         "id" : "VP-LT04",
+         "image" : "assets/img/parts/headlight.svg",
+         "image_alt" : "ภาพประกอบ ชุดไฟหน้าซ้าย (เลขอะไหล่ S11-4421010AB) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "headlight",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ชุดไฟหน้าซ้าย (เลขอะไหล่ S11-4421010AB)",
+         "note" : "เทียบเลขอะไหล่บนโคมเดิมก่อนสั่ง",
+         "offers_compared" : 1,
+         "part_no" : "S11-4421010AB",
+         "price" : 8880,
+         "side" : "ซ้าย",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "light",
+         "category_label" : "ไฟหน้า ไฟท้าย และไฟสัญญาณ",
+         "condition" : "ใหม่",
+         "condition_code" : "new",
+         "fit" : "check",
+         "id" : "VP-LT05",
+         "image" : "assets/img/parts/headlight.svg",
+         "image_alt" : "ภาพประกอบ ชุดไฟหน้าขวา (เลขอะไหล่ S11-4421020AB) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "headlight",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ชุดไฟหน้าขวา (เลขอะไหล่ S11-4421020AB)",
+         "note" : "เทียบเลขอะไหล่บนโคมเดิมก่อนสั่ง",
+         "offers_compared" : 1,
+         "part_no" : "S11-4421020AB",
+         "price" : 8880,
+         "side" : "ขวา",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "light",
+         "category_label" : "ไฟหน้า ไฟท้าย และไฟสัญญาณ",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "exact",
+         "id" : "VP-LT06",
+         "image" : "assets/img/parts/taillight.svg",
+         "image_alt" : "ภาพประกอบ ไฟท้ายขวา V1 ด้านนอก (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "taillight",
+         "models" : [
+            "V1"
+         ],
+         "name" : "ไฟท้ายขวา V1 ด้านนอก",
+         "note" : "มีทั้งแท้และเทียบ ราคาเริ่มต้นเป็นชิ้นเทียบ",
+         "offers_compared" : 6,
+         "part_no" : "S11-4433020",
+         "price" : 1750,
+         "side" : "ขวา",
+         "stock" : "มีของพร้อมส่งบางร้าน (ยืนยันก่อนชำระ)",
+         "years" : [
+            2022,
+            2023
+         ]
+      },
+      {
+         "category" : "light",
+         "category_label" : "ไฟหน้า ไฟท้าย และไฟสัญญาณ",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "exact",
+         "id" : "VP-LT07",
+         "image" : "assets/img/parts/taillight.svg",
+         "image_alt" : "ภาพประกอบ ไฟท้ายซ้าย V1 ด้านนอก (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "taillight",
+         "models" : [
+            "V1"
+         ],
+         "name" : "ไฟท้ายซ้าย V1 ด้านนอก",
+         "note" : "",
+         "offers_compared" : 2,
+         "part_no" : "S11-4433010",
+         "price" : 3350,
+         "side" : "ซ้าย",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023
+         ]
+      },
+      {
+         "category" : "light",
+         "category_label" : "ไฟหน้า ไฟท้าย และไฟสัญญาณ",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "exact",
+         "id" : "VP-LT08",
+         "image" : "assets/img/parts/taillight.svg",
+         "image_alt" : "ภาพประกอบ ไฟท้าย V1 ด้านในซ้าย (บนฝาท้าย) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "taillight",
+         "models" : [
+            "V1"
+         ],
+         "name" : "ไฟท้าย V1 ด้านในซ้าย (บนฝาท้าย)",
+         "note" : "",
+         "offers_compared" : 2,
+         "part_no" : "S11-4433030",
+         "price" : 1630,
+         "side" : "ซ้าย",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023
+         ]
+      },
+      {
+         "category" : "light",
+         "category_label" : "ไฟหน้า ไฟท้าย และไฟสัญญาณ",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "exact",
+         "id" : "VP-LT09",
+         "image" : "assets/img/parts/taillight.svg",
+         "image_alt" : "ภาพประกอบ ไฟท้าย V1 ด้านในขวา (บนฝาท้าย) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "taillight",
+         "models" : [
+            "V1"
+         ],
+         "name" : "ไฟท้าย V1 ด้านในขวา (บนฝาท้าย)",
+         "note" : "",
+         "offers_compared" : 2,
+         "part_no" : "S11-4433040",
+         "price" : 1060,
+         "side" : "ขวา",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023
+         ]
+      },
+      {
+         "category" : "light",
+         "category_label" : "ไฟหน้า ไฟท้าย และไฟสัญญาณ",
+         "condition" : "ใหม่",
+         "condition_code" : "new",
+         "fit" : "exact",
+         "id" : "VP-LT10",
+         "image" : "assets/img/parts/taillight.svg",
+         "image_alt" : "ภาพประกอบ ไฟท้ายซ้าย V-II (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "taillight",
+         "models" : [
+            "V2"
+         ],
+         "name" : "ไฟท้ายซ้าย V-II",
+         "note" : "ไฟท้าย V-II ใช้กับ V1 ไม่ได้",
+         "offers_compared" : 2,
+         "part_no" : "",
+         "price" : 3630,
+         "side" : "ซ้าย",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2024
+         ]
+      },
+      {
+         "category" : "light",
+         "category_label" : "ไฟหน้า ไฟท้าย และไฟสัญญาณ",
+         "condition" : "ใหม่",
+         "condition_code" : "new",
+         "fit" : "exact",
+         "id" : "VP-LT11",
+         "image" : "assets/img/parts/taillight.svg",
+         "image_alt" : "ภาพประกอบ ไฟท้ายขวา V-II (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "taillight",
+         "models" : [
+            "V2"
+         ],
+         "name" : "ไฟท้ายขวา V-II",
+         "note" : "ไฟท้าย V-II ใช้กับ V1 ไม่ได้",
+         "offers_compared" : 2,
+         "part_no" : "",
+         "price" : 3630,
+         "side" : "ขวา",
+         "stock" : "มีของพร้อมส่งบางร้าน (ยืนยันก่อนชำระ)",
+         "years" : [
+            2024
+         ]
+      },
+      {
+         "category" : "light",
+         "category_label" : "ไฟหน้า ไฟท้าย และไฟสัญญาณ",
+         "condition" : "ใหม่",
+         "condition_code" : "new",
+         "fit" : "exact",
+         "id" : "VP-LT12",
+         "image" : "assets/img/parts/taillight.svg",
+         "image_alt" : "ภาพประกอบ ไฟท้ายตัวกลาง V-II (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "taillight",
+         "models" : [
+            "V2"
+         ],
+         "name" : "ไฟท้ายตัวกลาง V-II",
+         "note" : "ชิ้นกลางเฉพาะ V-II",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 6810,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2024
+         ]
+      },
+      {
+         "category" : "light",
+         "category_label" : "ไฟหน้า ไฟท้าย และไฟสัญญาณ",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "exact",
+         "id" : "VP-LT13",
+         "image" : "assets/img/parts/taillight.svg",
+         "image_alt" : "ภาพประกอบ ไฟทับทิมในกันชนหลังซ้าย V1 (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "taillight",
+         "models" : [
+            "V1"
+         ],
+         "name" : "ไฟทับทิมในกันชนหลังซ้าย V1",
+         "note" : "",
+         "offers_compared" : 3,
+         "part_no" : "S11-4416030",
+         "price" : 850,
+         "side" : "ซ้าย",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023
+         ]
+      },
+      {
+         "category" : "light",
+         "category_label" : "ไฟหน้า ไฟท้าย และไฟสัญญาณ",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "exact",
+         "id" : "VP-LT14",
+         "image" : "assets/img/parts/taillight.svg",
+         "image_alt" : "ภาพประกอบ ไฟทับทิมในกันชนหลังขวา V1 (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "taillight",
+         "models" : [
+            "V1"
+         ],
+         "name" : "ไฟทับทิมในกันชนหลังขวา V1",
+         "note" : "",
+         "offers_compared" : 3,
+         "part_no" : "S11-4416040",
+         "price" : 850,
+         "side" : "ขวา",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023
+         ]
+      },
+      {
+         "category" : "light",
+         "category_label" : "ไฟหน้า ไฟท้าย และไฟสัญญาณ",
+         "condition" : "มือสอง (ถอดจากรถ)",
+         "condition_code" : "used",
+         "fit" : "check",
+         "id" : "VP-LT15",
+         "image" : "assets/img/parts/taillight.svg",
+         "image_alt" : "ภาพประกอบ ไฟทับทิมกันชนหลัง ซ้าย+ขวา (คู่) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "taillight",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ไฟทับทิมกันชนหลัง ซ้าย+ขวา (คู่)",
+         "note" : "ถอดจากรถ ตรวจรุ่นก่อนสั่ง",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 750,
+         "side" : "คู่",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "light",
+         "category_label" : "ไฟหน้า ไฟท้าย และไฟสัญญาณ",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-LT16",
+         "image" : "assets/img/parts/headlight.svg",
+         "image_alt" : "ภาพประกอบ ชุดไฟเลี้ยวขวา (S11-4411020) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "headlight",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ชุดไฟเลี้ยวขวา (S11-4411020)",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "S11-4411020",
+         "price" : 490,
+         "side" : "ขวา",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "exact",
+         "id" : "VP-BD01",
+         "image" : "assets/img/parts/bumper-front.svg",
+         "image_alt" : "ภาพประกอบ กันชนหน้า NETA V1 (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "bumper-front",
+         "models" : [
+            "V1"
+         ],
+         "name" : "กันชนหน้า NETA V1",
+         "note" : "ราคาเป็นชิ้นดิบ/ยังไม่ทำสี เว้นแต่แจ้ง",
+         "offers_compared" : 3,
+         "part_no" : "",
+         "price" : 2810,
+         "side" : "—",
+         "stock" : "มีของพร้อมส่งบางร้าน (ยืนยันก่อนชำระ)",
+         "years" : [
+            2022,
+            2023
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "มือสอง (ถอดจากรถ)",
+         "condition_code" : "used",
+         "fit" : "check",
+         "id" : "VP-BD02",
+         "image" : "assets/img/parts/bumper-front.svg",
+         "image_alt" : "ภาพประกอบ กันชนหน้า NETA V แท้ มือสอง (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "bumper-front",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "กันชนหน้า NETA V แท้ มือสอง",
+         "note" : "ตรวจรุ่นและรอยก่อนส่ง",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 2250,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "exact",
+         "id" : "VP-BD03",
+         "image" : "assets/img/parts/bumper-front.svg",
+         "image_alt" : "ภาพประกอบ กันชนหน้าตัวบน V1 (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "bumper-front",
+         "models" : [
+            "V1"
+         ],
+         "name" : "กันชนหน้าตัวบน V1",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 3250,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ใหม่",
+         "condition_code" : "new",
+         "fit" : "exact",
+         "id" : "VP-BD04",
+         "image" : "assets/img/parts/grille.svg",
+         "image_alt" : "ภาพประกอบ ตะแกรงกันชนหน้า V1 (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "grille",
+         "models" : [
+            "V1"
+         ],
+         "name" : "ตะแกรงกันชนหน้า V1",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 3130,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "exact",
+         "id" : "VP-BD05",
+         "image" : "assets/img/parts/grille.svg",
+         "image_alt" : "ภาพประกอบ ตะแกรงกันชนหน้าตัวล่าง (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "grille",
+         "models" : [
+            "V1"
+         ],
+         "name" : "ตะแกรงกันชนหน้าตัวล่าง",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 2380,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-BD06",
+         "image" : "assets/img/parts/grille.svg",
+         "image_alt" : "ภาพประกอบ กันชนหน้าพร้อมตะแกรง (S11-2803101AA) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "grille",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "กันชนหน้าพร้อมตะแกรง (S11-2803101AA)",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "S11-2803101AA",
+         "price" : 4380,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-BD07",
+         "image" : "assets/img/parts/bumper-front.svg",
+         "image_alt" : "ภาพประกอบ กันชนหน้าตัวล่าง (S11-2803102) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "bumper-front",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "กันชนหน้าตัวล่าง (S11-2803102)",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "S11-2803102",
+         "price" : 2990,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "exact",
+         "id" : "VP-BD08",
+         "image" : "assets/img/parts/bumper-front.svg",
+         "image_alt" : "ภาพประกอบ กันชนหน้าตัวบน V-II (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "bumper-front",
+         "models" : [
+            "V2"
+         ],
+         "name" : "กันชนหน้าตัวบน V-II",
+         "note" : "",
+         "offers_compared" : 2,
+         "part_no" : "",
+         "price" : 3130,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "exact",
+         "id" : "VP-BD09",
+         "image" : "assets/img/parts/bumper-front.svg",
+         "image_alt" : "ภาพประกอบ กันชนหน้าตัวล่าง V-II (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "bumper-front",
+         "models" : [
+            "V2"
+         ],
+         "name" : "กันชนหน้าตัวล่าง V-II",
+         "note" : "",
+         "offers_compared" : 2,
+         "part_no" : "",
+         "price" : 2190,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "exact",
+         "id" : "VP-BD10",
+         "image" : "assets/img/parts/grille.svg",
+         "image_alt" : "ภาพประกอบ ตะแกรงกันชนหน้า V-II (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "grille",
+         "models" : [
+            "V2"
+         ],
+         "name" : "ตะแกรงกันชนหน้า V-II",
+         "note" : "",
+         "offers_compared" : 2,
+         "part_no" : "",
+         "price" : 1940,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "exact",
+         "id" : "VP-BD11",
+         "image" : "assets/img/parts/grille.svg",
+         "image_alt" : "ภาพประกอบ ช่องลมกันชนหน้า V-II (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "grille",
+         "models" : [
+            "V2"
+         ],
+         "name" : "ช่องลมกันชนหน้า V-II",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 3090,
+         "side" : "—",
+         "stock" : "มีของพร้อมส่งบางร้าน (ยืนยันก่อนชำระ)",
+         "years" : [
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "exact",
+         "id" : "VP-BD12",
+         "image" : "assets/img/parts/bumper-rear.svg",
+         "image_alt" : "ภาพประกอบ กันชนหลัง V1 (ชิ้นเต็ม) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "bumper-rear",
+         "models" : [
+            "V1"
+         ],
+         "name" : "กันชนหลัง V1 (ชิ้นเต็ม)",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 2500,
+         "side" : "—",
+         "stock" : "มีของพร้อมส่งบางร้าน (ยืนยันก่อนชำระ)",
+         "years" : [
+            2022,
+            2023
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "exact",
+         "id" : "VP-BD13",
+         "image" : "assets/img/parts/bumper-rear.svg",
+         "image_alt" : "ภาพประกอบ กันชนหลังตัวบน V1 (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "bumper-rear",
+         "models" : [
+            "V1"
+         ],
+         "name" : "กันชนหลังตัวบน V1",
+         "note" : "",
+         "offers_compared" : 3,
+         "part_no" : "",
+         "price" : 2380,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "exact",
+         "id" : "VP-BD14",
+         "image" : "assets/img/parts/bumper-rear.svg",
+         "image_alt" : "ภาพประกอบ กันชนหลังตัวล่าง V1 (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "bumper-rear",
+         "models" : [
+            "V1"
+         ],
+         "name" : "กันชนหลังตัวล่าง V1",
+         "note" : "มีรุ่นมีคิ้ว/ไม่มีคิ้ว แจ้งก่อนสั่ง",
+         "offers_compared" : 3,
+         "part_no" : "",
+         "price" : 1500,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "exact",
+         "id" : "VP-BD15",
+         "image" : "assets/img/parts/bumper-rear.svg",
+         "image_alt" : "ภาพประกอบ กันชนหลังตัวบน V-II (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "bumper-rear",
+         "models" : [
+            "V2"
+         ],
+         "name" : "กันชนหลังตัวบน V-II",
+         "note" : "",
+         "offers_compared" : 2,
+         "part_no" : "",
+         "price" : 5630,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "exact",
+         "id" : "VP-BD16",
+         "image" : "assets/img/parts/bumper-rear.svg",
+         "image_alt" : "ภาพประกอบ กันชนหลังตัวล่าง V-II (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "bumper-rear",
+         "models" : [
+            "V2"
+         ],
+         "name" : "กันชนหลังตัวล่าง V-II",
+         "note" : "",
+         "offers_compared" : 2,
+         "part_no" : "",
+         "price" : 5130,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ใหม่",
+         "condition_code" : "new",
+         "fit" : "check",
+         "id" : "VP-BD17",
+         "image" : "assets/img/parts/bumper-rear.svg",
+         "image_alt" : "ภาพประกอบ กันชนหลังตัวบน (S11-2804101BA) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "bumper-rear",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "กันชนหลังตัวบน (S11-2804101BA)",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "S11-2804101BA",
+         "price" : 8740,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "มือสอง (ถอดจากรถ)",
+         "condition_code" : "used",
+         "fit" : "check",
+         "id" : "VP-BD18",
+         "image" : "assets/img/parts/bumper-rear.svg",
+         "image_alt" : "ภาพประกอบ กันชนหลังตัวบน มือสอง (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "bumper-rear",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "กันชนหลังตัวบน มือสอง",
+         "note" : "ถอดจากรถ ตรวจรุ่นก่อนสั่ง",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 2500,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-BD19",
+         "image" : "assets/img/parts/bumper-rear.svg",
+         "image_alt" : "ภาพประกอบ ชายล่างกันชนหลัง (S11-2804102) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "bumper-rear",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ชายล่างกันชนหลัง (S11-2804102)",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "S11-2804102",
+         "price" : 2750,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-BD20",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ ขายึดกันชนหน้าซ้าย (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ขายึดกันชนหน้าซ้าย",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "S11-2803210",
+         "price" : 240,
+         "side" : "ซ้าย",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-BD21",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ ขายึดกันชนหน้าขวา (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ขายึดกันชนหน้าขวา",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "S11-2803220",
+         "price" : 240,
+         "side" : "ขวา",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-BD22",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ ขายึดตรงกลางกันชนหน้า (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ขายึดตรงกลางกันชนหน้า",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "S11-2803230",
+         "price" : 1090,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-BD23",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ ขายึดกันชนหลังขวา (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ขายึดกันชนหลังขวา",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "S11-2804220",
+         "price" : 500,
+         "side" : "ขวา",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-BD24",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ คานเหล็กในกันชนหน้า (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "คานเหล็กในกันชนหน้า",
+         "note" : "",
+         "offers_compared" : 2,
+         "part_no" : "S11-2803700",
+         "price" : 2690,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "both",
+         "id" : "VP-BD25",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ ฝากระโปรงหน้า NETA V / V-II (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ฝากระโปรงหน้า NETA V / V-II",
+         "note" : "ใช้ร่วม V1/V-II ปี 22–24 ตามข้อมูลผู้ขาย",
+         "offers_compared" : 4,
+         "part_no" : "S11-8402010",
+         "price" : 4380,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-BD26",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ บานพับฝากระโปรงหน้าซ้าย (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "บานพับฝากระโปรงหน้าซ้าย",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "S11-8402610",
+         "price" : 830,
+         "side" : "ซ้าย",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-BD27",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ บานพับฝากระโปรงหน้าขวา (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "บานพับฝากระโปรงหน้าขวา",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "S11-8402620",
+         "price" : 830,
+         "side" : "ขวา",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-BD28",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ โครงรับฝากระโปรงหน้า (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "โครงรับฝากระโปรงหน้า",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "S11-5001010",
+         "price" : 3500,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-BD29",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ แผ่นปิดใต้ฝากระโปรงหน้า (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "แผ่นปิดใต้ฝากระโปรงหน้า",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "S11-1310010",
+         "price" : 2380,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "both",
+         "id" : "VP-BD30",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ แก้มหน้าซ้าย (บังโคลนหน้า) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "แก้มหน้าซ้าย (บังโคลนหน้า)",
+         "note" : "รุ่นมีรูไฟเลี้ยว ตรวจก่อนสั่ง",
+         "offers_compared" : 4,
+         "part_no" : "S11-8403011",
+         "price" : 2130,
+         "side" : "ซ้าย",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "both",
+         "id" : "VP-BD31",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ แก้มหน้าขวา (บังโคลนหน้า) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "แก้มหน้าขวา (บังโคลนหน้า)",
+         "note" : "รุ่นมีรูไฟเลี้ยว ตรวจก่อนสั่ง",
+         "offers_compared" : 3,
+         "part_no" : "S11-8403012",
+         "price" : 2130,
+         "side" : "ขวา",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-BD32",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ ขายึดบังโคลนขวา (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ขายึดบังโคลนขวา",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "S11-5300980",
+         "price" : 390,
+         "side" : "ขวา",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-BD33",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ คิ้วบังโคลนหน้าซ้าย (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "คิ้วบังโคลนหน้าซ้าย",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 720,
+         "side" : "ซ้าย",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-BD34",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ คิ้วบังโคลนหน้าขวา (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "คิ้วบังโคลนหน้าขวา",
+         "note" : "",
+         "offers_compared" : 2,
+         "part_no" : "S11-5500120",
+         "price" : 720,
+         "side" : "ขวา",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-BD35",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ คิ้วบังโคลนหลังซ้าย (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "คิ้วบังโคลนหลังซ้าย",
+         "note" : "",
+         "offers_compared" : 2,
+         "part_no" : "S11-5500130",
+         "price" : 720,
+         "side" : "ซ้าย",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-BD36",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ คิ้วบังโคลนหลังขวา (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "คิ้วบังโคลนหลังขวา",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "S11-5500140",
+         "price" : 810,
+         "side" : "ขวา",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-BD37",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ พลาสติกซุ้มล้อหน้าซ้าย (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "พลาสติกซุ้มล้อหน้าซ้าย",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "S11-3102101",
+         "price" : 830,
+         "side" : "ซ้าย",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-BD38",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ พลาสติกซุ้มล้อหน้าขวา (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "พลาสติกซุ้มล้อหน้าขวา",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "S11-3102201",
+         "price" : 830,
+         "side" : "ขวา",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-BD39",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ สเกิร์ตข้างซ้าย (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "สเกิร์ตข้างซ้าย",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "S11-5500310",
+         "price" : 1880,
+         "side" : "ซ้าย",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-BD40",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ แผ่นกันลมซ้ายตัวบน (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "แผ่นกันลมซ้ายตัวบน",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "S11-1032010",
+         "price" : 390,
+         "side" : "ซ้าย",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-BD41",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ แผ่นกันลมซ้ายตัวล่าง (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "แผ่นกันลมซ้ายตัวล่าง",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "S11-1032020",
+         "price" : 360,
+         "side" : "ซ้าย",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-BD42",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ แผ่นกันลมขวาตัวบน (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "แผ่นกันลมขวาตัวบน",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "S11-1032030",
+         "price" : 390,
+         "side" : "ขวา",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-BD43",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ แผ่นกันลมขวาตัวล่าง (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "แผ่นกันลมขวาตัวล่าง",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "S11-1032040",
+         "price" : 360,
+         "side" : "ขวา",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-BD44",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ เทปดำติดเสาประตู (ระบุตำแหน่ง) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "เทปดำติดเสาประตู (ระบุตำแหน่ง)",
+         "note" : "มี 9 ตำแหน่ง แจ้งเลขอะไหล่หรือส่งรูป",
+         "offers_compared" : 9,
+         "part_no" : "S11-55051xx",
+         "price" : 130,
+         "side" : "ระบุตอนสั่ง",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-BD45",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ คิ้วหลังคาซ้าย (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "คิ้วหลังคาซ้าย",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 2090,
+         "side" : "ซ้าย",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-BD46",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ ขายึดแผ่นกั้นห้องเครื่อง (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ขายึดแผ่นกั้นห้องเครื่อง",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "S11-5300160",
+         "price" : 1240,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "body",
+         "category_label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-BD47",
+         "image" : "assets/img/parts/charge-flap.svg",
+         "image_alt" : "ภาพประกอบ ฝาปิดหัวชาร์จด้านนอก (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "charge-flap",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ฝาปิดหัวชาร์จด้านนอก",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 1190,
+         "side" : "ระบุตอนสั่ง",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "door",
+         "category_label" : "ประตู ฝาท้าย และกลไกประตู",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "both",
+         "id" : "VP-DR01",
+         "image" : "assets/img/parts/door.svg",
+         "image_alt" : "ภาพประกอบ ประตูหน้าซ้าย (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "door",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ประตูหน้าซ้าย",
+         "note" : "มีบานเปล่าและบานพร้อมอุปกรณ์ แจ้งก่อนสั่ง",
+         "offers_compared" : 4,
+         "part_no" : "S11-6101010",
+         "price" : 5630,
+         "side" : "ซ้าย",
+         "stock" : "มีของพร้อมส่งบางร้าน (ยืนยันก่อนชำระ)",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "door",
+         "category_label" : "ประตู ฝาท้าย และกลไกประตู",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-DR02",
+         "image" : "assets/img/parts/door.svg",
+         "image_alt" : "ภาพประกอบ ประตูหน้าขวา (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "door",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ประตูหน้าขวา",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 8610,
+         "side" : "ขวา",
+         "stock" : "มีของพร้อมส่งบางร้าน (ยืนยันก่อนชำระ)",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "door",
+         "category_label" : "ประตู ฝาท้าย และกลไกประตู",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "both",
+         "id" : "VP-DR03",
+         "image" : "assets/img/parts/door.svg",
+         "image_alt" : "ภาพประกอบ ประตูหลังซ้าย (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "door",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ประตูหลังซ้าย",
+         "note" : "มีบานเปล่าและบานพร้อมอุปกรณ์ แจ้งก่อนสั่ง",
+         "offers_compared" : 4,
+         "part_no" : "S11-6201010",
+         "price" : 5630,
+         "side" : "ซ้าย",
+         "stock" : "มีของพร้อมส่งบางร้าน (ยืนยันก่อนชำระ)",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "door",
+         "category_label" : "ประตู ฝาท้าย และกลไกประตู",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "both",
+         "id" : "VP-DR04",
+         "image" : "assets/img/parts/door.svg",
+         "image_alt" : "ภาพประกอบ ประตูหลังขวา (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "door",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ประตูหลังขวา",
+         "note" : "",
+         "offers_compared" : 2,
+         "part_no" : "",
+         "price" : 5630,
+         "side" : "ขวา",
+         "stock" : "มีของพร้อมส่งบางร้าน (ยืนยันก่อนชำระ)",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "door",
+         "category_label" : "ประตู ฝาท้าย และกลไกประตู",
+         "condition" : "เทียบ / OEM",
+         "condition_code" : "oem",
+         "fit" : "exact",
+         "id" : "VP-DR05",
+         "image" : "assets/img/parts/tailgate.svg",
+         "image_alt" : "ภาพประกอบ ฝาท้าย V1 (บานเปล่า) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "tailgate",
+         "models" : [
+            "V1"
+         ],
+         "name" : "ฝาท้าย V1 (บานเปล่า)",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 6380,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023
+         ]
+      },
+      {
+         "category" : "door",
+         "category_label" : "ประตู ฝาท้าย และกลไกประตู",
+         "condition" : "เทียบ / OEM",
+         "condition_code" : "oem",
+         "fit" : "exact",
+         "id" : "VP-DR06",
+         "image" : "assets/img/parts/tailgate.svg",
+         "image_alt" : "ภาพประกอบ ฝาท้าย V-II (บานเปล่า) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "tailgate",
+         "models" : [
+            "V2"
+         ],
+         "name" : "ฝาท้าย V-II (บานเปล่า)",
+         "note" : "ฝาท้าย V-II ต่างจาก V1",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 10380,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2024
+         ]
+      },
+      {
+         "category" : "door",
+         "category_label" : "ประตู ฝาท้าย และกลไกประตู",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "check",
+         "id" : "VP-DR07",
+         "image" : "assets/img/parts/tailgate.svg",
+         "image_alt" : "ภาพประกอบ ฝาท้าย (S11-6301010) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "tailgate",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ฝาท้าย (S11-6301010)",
+         "note" : "ตรวจรุ่นก่อนสั่ง",
+         "offers_compared" : 3,
+         "part_no" : "S11-6301010",
+         "price" : 6250,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "door",
+         "category_label" : "ประตู ฝาท้าย และกลไกประตู",
+         "condition" : "มือสอง (ถอดจากรถ)",
+         "condition_code" : "used",
+         "fit" : "check",
+         "id" : "VP-DR08",
+         "image" : "assets/img/parts/tailgate.svg",
+         "image_alt" : "ภาพประกอบ ฝาท้ายพร้อมกระจกและอุปกรณ์ครบ มือสอง (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "tailgate",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ฝาท้ายพร้อมกระจกและอุปกรณ์ครบ มือสอง",
+         "note" : "ถอดจากรถ",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 6880,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "door",
+         "category_label" : "ประตู ฝาท้าย และกลไกประตู",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-DR09",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ โช้คค้ำฝาท้าย (ต่อข้าง) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "โช้คค้ำฝาท้าย (ต่อข้าง)",
+         "note" : "",
+         "offers_compared" : 3,
+         "part_no" : "",
+         "price" : 630,
+         "side" : "ระบุตอนสั่ง",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "door",
+         "category_label" : "ประตู ฝาท้าย และกลไกประตู",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-DR10",
+         "image" : "assets/img/parts/door.svg",
+         "image_alt" : "ภาพประกอบ กลอนฝาท้าย (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "door",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "กลอนฝาท้าย",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 1250,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "door",
+         "category_label" : "ประตู ฝาท้าย และกลไกประตู",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-DR11",
+         "image" : "assets/img/parts/door.svg",
+         "image_alt" : "ภาพประกอบ มือเปิดประตูด้านใน (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "door",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "มือเปิดประตูด้านใน",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 720,
+         "side" : "ระบุตอนสั่ง",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "door",
+         "category_label" : "ประตู ฝาท้าย และกลไกประตู",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-DR12",
+         "image" : "assets/img/parts/door.svg",
+         "image_alt" : "ภาพประกอบ มือเปิดประตูหน้าด้านนอกซ้าย (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "door",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "มือเปิดประตูหน้าด้านนอกซ้าย",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "S11-6105050AB",
+         "price" : 1060,
+         "side" : "ซ้าย",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "door",
+         "category_label" : "ประตู ฝาท้าย และกลไกประตู",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-DR13",
+         "image" : "assets/img/parts/door.svg",
+         "image_alt" : "ภาพประกอบ มอเตอร์เซ็นทรัลล็อก (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "door",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "มอเตอร์เซ็นทรัลล็อก",
+         "note" : "ระบุตำแหน่งประตู",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 1250,
+         "side" : "ระบุตอนสั่ง",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "door",
+         "category_label" : "ประตู ฝาท้าย และกลไกประตู",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-DR14",
+         "image" : "assets/img/parts/window-regulator.svg",
+         "image_alt" : "ภาพประกอบ รางยกกระจกพร้อมมอเตอร์ (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "window-regulator",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "รางยกกระจกพร้อมมอเตอร์",
+         "note" : "ระบุตำแหน่งประตู",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 1640,
+         "side" : "ระบุตอนสั่ง",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "glass",
+         "category_label" : "กระจก กระจกมองข้าง และกล้อง",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "check",
+         "id" : "VP-GL01",
+         "image" : "assets/img/parts/windshield.svg",
+         "image_alt" : "ภาพประกอบ กระจกบังลมหน้า (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "windshield",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "กระจกบังลมหน้า",
+         "note" : "ราคาไม่รวมค่าติดตั้ง",
+         "offers_compared" : 2,
+         "part_no" : "S11-5206100AF",
+         "price" : 5250,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "glass",
+         "category_label" : "กระจก กระจกมองข้าง และกล้อง",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "both",
+         "id" : "VP-GL02",
+         "image" : "assets/img/parts/side-mirror.svg",
+         "image_alt" : "ภาพประกอบ กระจกมองข้างขวาทั้งชุด (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "side-mirror",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "กระจกมองข้างขวาทั้งชุด",
+         "note" : "มีหลายสี แจ้งสีตัวรถ",
+         "offers_compared" : 6,
+         "part_no" : "S11-8202200AC",
+         "price" : 1500,
+         "side" : "ขวา",
+         "stock" : "มีของพร้อมส่งบางร้าน (ยืนยันก่อนชำระ)",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "glass",
+         "category_label" : "กระจก กระจกมองข้าง และกล้อง",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "both",
+         "id" : "VP-GL03",
+         "image" : "assets/img/parts/side-mirror.svg",
+         "image_alt" : "ภาพประกอบ กระจกมองข้างซ้ายทั้งชุด (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "side-mirror",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "กระจกมองข้างซ้ายทั้งชุด",
+         "note" : "มีหลายสี แจ้งสีตัวรถ",
+         "offers_compared" : 4,
+         "part_no" : "S11-8202100AC",
+         "price" : 2750,
+         "side" : "ซ้าย",
+         "stock" : "มีของพร้อมส่งบางร้าน (ยืนยันก่อนชำระ)",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "glass",
+         "category_label" : "กระจก กระจกมองข้าง และกล้อง",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-GL04",
+         "image" : "assets/img/parts/side-mirror.svg",
+         "image_alt" : "ภาพประกอบ เลนส์กระจกมองข้าง (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "side-mirror",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "เลนส์กระจกมองข้าง",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 450,
+         "side" : "ระบุตอนสั่ง",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "glass",
+         "category_label" : "กระจก กระจกมองข้าง และกล้อง",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-GL05",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ กล้องมองหลัง (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "กล้องมองหลัง",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 630,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "glass",
+         "category_label" : "กระจก กระจกมองข้าง และกล้อง",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-GL06",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ ชุดสายไฟกล้องหลัง (ในรถ+กันชนหลัง) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ชุดสายไฟกล้องหลัง (ในรถ+กันชนหลัง)",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 630,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "glass",
+         "category_label" : "กระจก กระจกมองข้าง และกล้อง",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-GL07",
+         "image" : "assets/img/parts/wiper.svg",
+         "image_alt" : "ภาพประกอบ มอเตอร์ฉีดน้ำล้างกระจกหน้า (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "wiper",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "มอเตอร์ฉีดน้ำล้างกระจกหน้า",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 380,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "brake",
+         "category_label" : "เบรกและเซ็นเซอร์",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-BR01",
+         "image" : "assets/img/parts/brake-pad.svg",
+         "image_alt" : "ภาพประกอบ ผ้าเบรกหน้า (มาตรฐาน) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "brake-pad",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ผ้าเบรกหน้า (มาตรฐาน)",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 990,
+         "side" : "คู่",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "brake",
+         "category_label" : "เบรกและเซ็นเซอร์",
+         "condition" : "ใหม่",
+         "condition_code" : "new",
+         "fit" : "both",
+         "id" : "VP-BR02",
+         "image" : "assets/img/parts/brake-pad.svg",
+         "image_alt" : "ภาพประกอบ ผ้าเบรกหน้า Hi-Q (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "brake-pad",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ผ้าเบรกหน้า Hi-Q",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 1890,
+         "side" : "คู่",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "brake",
+         "category_label" : "เบรกและเซ็นเซอร์",
+         "condition" : "ใหม่",
+         "condition_code" : "new",
+         "fit" : "both",
+         "id" : "VP-BR03",
+         "image" : "assets/img/parts/brake-pad.svg",
+         "image_alt" : "ภาพประกอบ ผ้าเบรกหน้า Nexzter MU spec (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "brake-pad",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ผ้าเบรกหน้า Nexzter MU spec",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 2050,
+         "side" : "คู่",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "brake",
+         "category_label" : "เบรกและเซ็นเซอร์",
+         "condition" : "ใหม่",
+         "condition_code" : "new",
+         "fit" : "both",
+         "id" : "VP-BR04",
+         "image" : "assets/img/parts/brake-pad.svg",
+         "image_alt" : "ภาพประกอบ ผ้าเบรกหน้า Nexzter Pro spec (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "brake-pad",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ผ้าเบรกหน้า Nexzter Pro spec",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 2970,
+         "side" : "คู่",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "brake",
+         "category_label" : "เบรกและเซ็นเซอร์",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-BR05",
+         "image" : "assets/img/parts/brake-pad.svg",
+         "image_alt" : "ภาพประกอบ ผ้าเบรกหลัง (มาตรฐาน) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "brake-pad",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ผ้าเบรกหลัง (มาตรฐาน)",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 850,
+         "side" : "คู่",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "brake",
+         "category_label" : "เบรกและเซ็นเซอร์",
+         "condition" : "ใหม่",
+         "condition_code" : "new",
+         "fit" : "both",
+         "id" : "VP-BR06",
+         "image" : "assets/img/parts/brake-pad.svg",
+         "image_alt" : "ภาพประกอบ ผ้าเบรกหลัง Hi-Q (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "brake-pad",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ผ้าเบรกหลัง Hi-Q",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 1490,
+         "side" : "คู่",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "brake",
+         "category_label" : "เบรกและเซ็นเซอร์",
+         "condition" : "ใหม่",
+         "condition_code" : "new",
+         "fit" : "both",
+         "id" : "VP-BR07",
+         "image" : "assets/img/parts/brake-pad.svg",
+         "image_alt" : "ภาพประกอบ ผ้าเบรกหลัง Nexzter MU spec (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "brake-pad",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ผ้าเบรกหลัง Nexzter MU spec",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 1830,
+         "side" : "คู่",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "brake",
+         "category_label" : "เบรกและเซ็นเซอร์",
+         "condition" : "ใหม่",
+         "condition_code" : "new",
+         "fit" : "both",
+         "id" : "VP-BR08",
+         "image" : "assets/img/parts/brake-pad.svg",
+         "image_alt" : "ภาพประกอบ ผ้าเบรกหลัง Nexzter Pro spec (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "brake-pad",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ผ้าเบรกหลัง Nexzter Pro spec",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 2650,
+         "side" : "คู่",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "brake",
+         "category_label" : "เบรกและเซ็นเซอร์",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "check",
+         "id" : "VP-BR09",
+         "image" : "assets/img/parts/brake-pad.svg",
+         "image_alt" : "ภาพประกอบ ผ้าเบรก NETA V (ระบุหน้า/หลัง) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "brake-pad",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ผ้าเบรก NETA V (ระบุหน้า/หลัง)",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 690,
+         "side" : "ระบุตอนสั่ง",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "brake",
+         "category_label" : "เบรกและเซ็นเซอร์",
+         "condition" : "ใหม่",
+         "condition_code" : "new",
+         "fit" : "both",
+         "id" : "VP-BR10",
+         "image" : "assets/img/parts/brake-disc.svg",
+         "image_alt" : "ภาพประกอบ จานเบรก Runstop เดิม Std (คู่) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "brake-disc",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "จานเบรก Runstop เดิม Std (คู่)",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 1730,
+         "side" : "คู่",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "brake",
+         "category_label" : "เบรกและเซ็นเซอร์",
+         "condition" : "ใหม่",
+         "condition_code" : "new",
+         "fit" : "both",
+         "id" : "VP-BR11",
+         "image" : "assets/img/parts/brake-disc.svg",
+         "image_alt" : "ภาพประกอบ จานเบรก Runstop เดิม Slot (คู่) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "brake-disc",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "จานเบรก Runstop เดิม Slot (คู่)",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 2980,
+         "side" : "คู่",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "brake",
+         "category_label" : "เบรกและเซ็นเซอร์",
+         "condition" : "ใหม่",
+         "condition_code" : "new",
+         "fit" : "both",
+         "id" : "VP-BR12",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ ชุดจานขยาย 285 มม. พร้อมขายึด เจาะรูเซาะร่อง (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ชุดจานขยาย 285 มม. พร้อมขายึด เจาะรูเซาะร่อง",
+         "note" : "งานอัปเกรด ควรติดตั้งโดยอู่",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 6500,
+         "side" : "คู่",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "brake",
+         "category_label" : "เบรกและเซ็นเซอร์",
+         "condition" : "ใหม่",
+         "condition_code" : "new",
+         "fit" : "both",
+         "id" : "VP-BR13",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ ชุดจานขยาย 285 มม. พร้อมขายึด (ก้างปลา/EX-C) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ชุดจานขยาย 285 มม. พร้อมขายึด (ก้างปลา/EX-C)",
+         "note" : "งานอัปเกรด ควรติดตั้งโดยอู่",
+         "offers_compared" : 2,
+         "part_no" : "",
+         "price" : 7970,
+         "side" : "คู่",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "brake",
+         "category_label" : "เบรกและเซ็นเซอร์",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-BR14",
+         "image" : "assets/img/parts/sensor.svg",
+         "image_alt" : "ภาพประกอบ สวิตช์แป้นไฟเบรก (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "sensor",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "สวิตช์แป้นไฟเบรก",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 720,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "brake",
+         "category_label" : "เบรกและเซ็นเซอร์",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-BR15",
+         "image" : "assets/img/parts/sensor.svg",
+         "image_alt" : "ภาพประกอบ เซนเซอร์ ABS หน้า (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "sensor",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "เซนเซอร์ ABS หน้า",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 990,
+         "side" : "ระบุตอนสั่ง",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "brake",
+         "category_label" : "เบรกและเซ็นเซอร์",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-BR16",
+         "image" : "assets/img/parts/sensor.svg",
+         "image_alt" : "ภาพประกอบ เซนเซอร์ ABS หลังซ้าย (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "sensor",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "เซนเซอร์ ABS หลังซ้าย",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 1250,
+         "side" : "ซ้าย",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "brake",
+         "category_label" : "เบรกและเซ็นเซอร์",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-BR17",
+         "image" : "assets/img/parts/brake-disc.svg",
+         "image_alt" : "ภาพประกอบ ชุดปั๊มเบรกหลัง (คาลิปเปอร์) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "brake-disc",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ชุดปั๊มเบรกหลัง (คาลิปเปอร์)",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 3870,
+         "side" : "ระบุตอนสั่ง",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "brake",
+         "category_label" : "เบรกและเซ็นเซอร์",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-BR18",
+         "image" : "assets/img/parts/brake-disc.svg",
+         "image_alt" : "ภาพประกอบ มอเตอร์เบรกมือไฟฟ้า (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "brake-disc",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "มอเตอร์เบรกมือไฟฟ้า",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 1300,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "brake",
+         "category_label" : "เบรกและเซ็นเซอร์",
+         "condition" : "ใหม่",
+         "condition_code" : "new",
+         "fit" : "check",
+         "id" : "VP-BR19",
+         "image" : "assets/img/parts/ecu.svg",
+         "image_alt" : "ภาพประกอบ กล่องเบรกมือไฟฟ้า EPB (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "ecu",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "กล่องเบรกมือไฟฟ้า EPB",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 4380,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "suspension",
+         "category_label" : "ช่วงล่าง ล้อ และส่งกำลัง",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "both",
+         "id" : "VP-SU01",
+         "image" : "assets/img/parts/control-arm.svg",
+         "image_alt" : "ภาพประกอบ ปีกนกหน้าตัวล่าง (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "control-arm",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ปีกนกหน้าตัวล่าง",
+         "note" : "",
+         "offers_compared" : 3,
+         "part_no" : "S00-2909010",
+         "price" : 560,
+         "side" : "ระบุตอนสั่ง",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "suspension",
+         "category_label" : "ช่วงล่าง ล้อ และส่งกำลัง",
+         "condition" : "ใหม่",
+         "condition_code" : "new",
+         "fit" : "both",
+         "id" : "VP-SU02",
+         "image" : "assets/img/parts/hub-bearing.svg",
+         "image_alt" : "ภาพประกอบ ดุมล้อหลังพร้อมลูกปืน (แท้) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "hub-bearing",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ดุมล้อหลังพร้อมลูกปืน (แท้)",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 1770,
+         "side" : "ระบุตอนสั่ง",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "suspension",
+         "category_label" : "ช่วงล่าง ล้อ และส่งกำลัง",
+         "condition" : "เทียบ / OEM",
+         "condition_code" : "oem",
+         "fit" : "both",
+         "id" : "VP-SU03",
+         "image" : "assets/img/parts/hub-bearing.svg",
+         "image_alt" : "ภาพประกอบ ดุมล้อหลังพร้อมลูกปืน (เทียบ) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "hub-bearing",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ดุมล้อหลังพร้อมลูกปืน (เทียบ)",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 1120,
+         "side" : "ระบุตอนสั่ง",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "suspension",
+         "category_label" : "ช่วงล่าง ล้อ และส่งกำลัง",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-SU04",
+         "image" : "assets/img/parts/hub-bearing.svg",
+         "image_alt" : "ภาพประกอบ ลูกปืนล้อหน้า (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "hub-bearing",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ลูกปืนล้อหน้า",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 850,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "suspension",
+         "category_label" : "ช่วงล่าง ล้อ และส่งกำลัง",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-SU05",
+         "image" : "assets/img/parts/hub-bearing.svg",
+         "image_alt" : "ภาพประกอบ ดุมล้อหน้า (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "hub-bearing",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ดุมล้อหน้า",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 1170,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "suspension",
+         "category_label" : "ช่วงล่าง ล้อ และส่งกำลัง",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-SU06",
+         "image" : "assets/img/parts/control-arm.svg",
+         "image_alt" : "ภาพประกอบ ลูกหมากปลายแร็ค (คันชัก) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "control-arm",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ลูกหมากปลายแร็ค (คันชัก)",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 590,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "suspension",
+         "category_label" : "ช่วงล่าง ล้อ และส่งกำลัง",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-SU07",
+         "image" : "assets/img/parts/control-arm.svg",
+         "image_alt" : "ภาพประกอบ ลูกหมากแร็ค (ไม้ตีกลอง) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "control-arm",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ลูกหมากแร็ค (ไม้ตีกลอง)",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 720,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "suspension",
+         "category_label" : "ช่วงล่าง ล้อ และส่งกำลัง",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "both",
+         "id" : "VP-SU08",
+         "image" : "assets/img/parts/shock.svg",
+         "image_alt" : "ภาพประกอบ โช้คอัพหน้า (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "shock",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "โช้คอัพหน้า",
+         "note" : "",
+         "offers_compared" : 3,
+         "part_no" : "",
+         "price" : 1880,
+         "side" : "ระบุตอนสั่ง",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "suspension",
+         "category_label" : "ช่วงล่าง ล้อ และส่งกำลัง",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-SU09",
+         "image" : "assets/img/parts/shock.svg",
+         "image_alt" : "ภาพประกอบ โช้คอัพหลัง อัปเกรด (คู่) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "shock",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "โช้คอัพหลัง อัปเกรด (คู่)",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 2560,
+         "side" : "คู่",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "suspension",
+         "category_label" : "ช่วงล่าง ล้อ และส่งกำลัง",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-SU10",
+         "image" : "assets/img/parts/shock.svg",
+         "image_alt" : "ภาพประกอบ เบ้าโช้คหน้า (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "shock",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "เบ้าโช้คหน้า",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 780,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "suspension",
+         "category_label" : "ช่วงล่าง ล้อ และส่งกำลัง",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-SU11",
+         "image" : "assets/img/parts/shock.svg",
+         "image_alt" : "ภาพประกอบ ยางกันฝุ่นพร้อมยางกันกระแทกโช้คหน้า (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "shock",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ยางกันฝุ่นพร้อมยางกันกระแทกโช้คหน้า",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 720,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "suspension",
+         "category_label" : "ช่วงล่าง ล้อ และส่งกำลัง",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-SU12",
+         "image" : "assets/img/parts/shock.svg",
+         "image_alt" : "ภาพประกอบ ยางรองสปริงหลังตัวบน (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "shock",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ยางรองสปริงหลังตัวบน",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 330,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "suspension",
+         "category_label" : "ช่วงล่าง ล้อ และส่งกำลัง",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-SU13",
+         "image" : "assets/img/parts/shock.svg",
+         "image_alt" : "ภาพประกอบ ยางกันกระแทกสปริงหลัง (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "shock",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ยางกันกระแทกสปริงหลัง",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 330,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "suspension",
+         "category_label" : "ช่วงล่าง ล้อ และส่งกำลัง",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-SU14",
+         "image" : "assets/img/parts/control-arm.svg",
+         "image_alt" : "ภาพประกอบ บูชยางรัดเหล็กกันโคลงหน้า (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "control-arm",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "บูชยางรัดเหล็กกันโคลงหน้า",
+         "note" : "",
+         "offers_compared" : 2,
+         "part_no" : "",
+         "price" : 200,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "suspension",
+         "category_label" : "ช่วงล่าง ล้อ และส่งกำลัง",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "both",
+         "id" : "VP-SU15",
+         "image" : "assets/img/parts/control-arm.svg",
+         "image_alt" : "ภาพประกอบ เหล็กกันโคลง (หนวดกุ้ง) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "control-arm",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "เหล็กกันโคลง (หนวดกุ้ง)",
+         "note" : "มีแท้และ OEM",
+         "offers_compared" : 2,
+         "part_no" : "",
+         "price" : 2380,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "suspension",
+         "category_label" : "ช่วงล่าง ล้อ และส่งกำลัง",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-SU16",
+         "image" : "assets/img/parts/drive-shaft.svg",
+         "image_alt" : "ภาพประกอบ ยางหุ้มเพลาขับหน้า (ตัวใน/ตัวนอก) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "drive-shaft",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ยางหุ้มเพลาขับหน้า (ตัวใน/ตัวนอก)",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 490,
+         "side" : "ระบุตอนสั่ง",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "suspension",
+         "category_label" : "ช่วงล่าง ล้อ และส่งกำลัง",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-SU17",
+         "image" : "assets/img/parts/drive-shaft.svg",
+         "image_alt" : "ภาพประกอบ เพลาขับหน้า (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "drive-shaft",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "เพลาขับหน้า",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 3800,
+         "side" : "ระบุตอนสั่ง",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "suspension",
+         "category_label" : "ช่วงล่าง ล้อ และส่งกำลัง",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-SU18",
+         "image" : "assets/img/parts/control-arm.svg",
+         "image_alt" : "ภาพประกอบ คอม้าล้อหน้า (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "control-arm",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "คอม้าล้อหน้า",
+         "note" : "",
+         "offers_compared" : 2,
+         "part_no" : "S11-3501102BJ",
+         "price" : 2350,
+         "side" : "ระบุตอนสั่ง",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "suspension",
+         "category_label" : "ช่วงล่าง ล้อ และส่งกำลัง",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-SU19",
+         "image" : "assets/img/parts/control-arm.svg",
+         "image_alt" : "ภาพประกอบ แขนยึดคานหลัง (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "control-arm",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "แขนยึดคานหลัง",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 1190,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "suspension",
+         "category_label" : "ช่วงล่าง ล้อ และส่งกำลัง",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-SU20",
+         "image" : "assets/img/parts/hub-bearing.svg",
+         "image_alt" : "ภาพประกอบ ชุดซ่อมลูกปืนมอเตอร์ขับเคลื่อน (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "hub-bearing",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ชุดซ่อมลูกปืนมอเตอร์ขับเคลื่อน",
+         "note" : "ควรติดตั้งโดยอู่ EV",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 5060,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "suspension",
+         "category_label" : "ช่วงล่าง ล้อ และส่งกำลัง",
+         "condition" : "มือสอง (ถอดจากรถ)",
+         "condition_code" : "used",
+         "fit" : "check",
+         "id" : "VP-SU21",
+         "image" : "assets/img/parts/shock.svg",
+         "image_alt" : "ภาพประกอบ ช่วงล่างหลังพร้อมระบบเบรกทั้งชุด มือสอง (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "shock",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ช่วงล่างหลังพร้อมระบบเบรกทั้งชุด มือสอง",
+         "note" : "ถอดจากรถ",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 7500,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "cooling",
+         "category_label" : "ระบายความร้อนและแอร์",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "both",
+         "id" : "VP-CL01",
+         "image" : "assets/img/parts/radiator.svg",
+         "image_alt" : "ภาพประกอบ หม้อน้ำ (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "radiator",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "หม้อน้ำ",
+         "note" : "ใช้ร่วม V1/V-II ตามข้อมูลผู้ขาย",
+         "offers_compared" : 4,
+         "part_no" : "S11-2127010",
+         "price" : 1880,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "cooling",
+         "category_label" : "ระบายความร้อนและแอร์",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "both",
+         "id" : "VP-CL02",
+         "image" : "assets/img/parts/radiator.svg",
+         "image_alt" : "ภาพประกอบ ชุดพัดลมหม้อน้ำพร้อมโครงและมอเตอร์ (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "radiator",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ชุดพัดลมหม้อน้ำพร้อมโครงและมอเตอร์",
+         "note" : "",
+         "offers_compared" : 3,
+         "part_no" : "",
+         "price" : 1880,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "cooling",
+         "category_label" : "ระบายความร้อนและแอร์",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-CL03",
+         "image" : "assets/img/parts/radiator.svg",
+         "image_alt" : "ภาพประกอบ โครงยึดพัดลมหม้อน้ำ (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "radiator",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "โครงยึดพัดลมหม้อน้ำ",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 2960,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "cooling",
+         "category_label" : "ระบายความร้อนและแอร์",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-CL04",
+         "image" : "assets/img/parts/radiator.svg",
+         "image_alt" : "ภาพประกอบ แผงแอร์ (คอยล์ร้อน) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "radiator",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "แผงแอร์ (คอยล์ร้อน)",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 2960,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "cooling",
+         "category_label" : "ระบายความร้อนและแอร์",
+         "condition" : "มีหลายสภาพให้เลือก",
+         "condition_code" : "mixed",
+         "fit" : "both",
+         "id" : "VP-CL05",
+         "image" : "assets/img/parts/ac-compressor.svg",
+         "image_alt" : "ภาพประกอบ คอมเพรสเซอร์แอร์ไฟฟ้า (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "ac-compressor",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "คอมเพรสเซอร์แอร์ไฟฟ้า",
+         "note" : "มีใหม่และมือสอง ราคาต่างกันมาก",
+         "offers_compared" : 2,
+         "part_no" : "",
+         "price" : 5630,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "cooling",
+         "category_label" : "ระบายความร้อนและแอร์",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-CL06",
+         "image" : "assets/img/parts/cabin-filter.svg",
+         "image_alt" : "ภาพประกอบ กรองแอร์ห้องโดยสาร (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "cabin-filter",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "กรองแอร์ห้องโดยสาร",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 220,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "cooling",
+         "category_label" : "ระบายความร้อนและแอร์",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-CL07",
+         "image" : "assets/img/parts/water-pump.svg",
+         "image_alt" : "ภาพประกอบ ปั๊มน้ำระบบมอเตอร์ (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "water-pump",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ปั๊มน้ำระบบมอเตอร์",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 3740,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "cooling",
+         "category_label" : "ระบายความร้อนและแอร์",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-CL08",
+         "image" : "assets/img/parts/battery.svg",
+         "image_alt" : "ภาพประกอบ ปั๊มน้ำระบบแบตเตอรี่ (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "battery",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ปั๊มน้ำระบบแบตเตอรี่",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 3740,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "cooling",
+         "category_label" : "ระบายความร้อนและแอร์",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-CL09",
+         "image" : "assets/img/parts/radiator.svg",
+         "image_alt" : "ภาพประกอบ ออยล์คูลเลอร์ / ชุดระบายความร้อน (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "radiator",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ออยล์คูลเลอร์ / ชุดระบายความร้อน",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 5060,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "ev",
+         "category_label" : "ระบบไฟฟ้า EV และกล่องควบคุม",
+         "condition" : "ใหม่",
+         "condition_code" : "new",
+         "fit" : "check",
+         "id" : "VP-EV01",
+         "image" : "assets/img/parts/ecu.svg",
+         "image_alt" : "ภาพประกอบ กล่อง CDU (ใหม่) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "ecu",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "กล่อง CDU (ใหม่)",
+         "note" : "สั่ง 10 ชิ้นขึ้นไป ขอราคาฟลีตได้",
+         "offers_compared" : 3,
+         "part_no" : "S11-2107010AC",
+         "price" : 22500,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "ev",
+         "category_label" : "ระบบไฟฟ้า EV และกล่องควบคุม",
+         "condition" : "มือสอง (ถอดจากรถ)",
+         "condition_code" : "used",
+         "fit" : "check",
+         "id" : "VP-EV02",
+         "image" : "assets/img/parts/ecu.svg",
+         "image_alt" : "ภาพประกอบ กล่อง CDU มือสอง (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "ecu",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "กล่อง CDU มือสอง",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 14380,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "ev",
+         "category_label" : "ระบบไฟฟ้า EV และกล่องควบคุม",
+         "condition" : "ใหม่",
+         "condition_code" : "new",
+         "fit" : "check",
+         "id" : "VP-EV03",
+         "image" : "assets/img/parts/ecu.svg",
+         "image_alt" : "ภาพประกอบ กล่อง BCU (ใหม่) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "ecu",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "กล่อง BCU (ใหม่)",
+         "note" : "สั่ง 10 ชิ้นขึ้นไป ขอราคาฟลีตได้",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 10630,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "ev",
+         "category_label" : "ระบบไฟฟ้า EV และกล่องควบคุม",
+         "condition" : "ใหม่",
+         "condition_code" : "new",
+         "fit" : "check",
+         "id" : "VP-EV04",
+         "image" : "assets/img/parts/ecu.svg",
+         "image_alt" : "ภาพประกอบ กล่อง SRS / Airbag ECU (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "ecu",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "กล่อง SRS / Airbag ECU",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 3630,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "ev",
+         "category_label" : "ระบบไฟฟ้า EV และกล่องควบคุม",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "exact",
+         "id" : "VP-EV05",
+         "image" : "assets/img/parts/display.svg",
+         "image_alt" : "ภาพประกอบ จอกลาง Infotainment V1 (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "display",
+         "models" : [
+            "V1"
+         ],
+         "name" : "จอกลาง Infotainment V1",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 6250,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023
+         ]
+      },
+      {
+         "category" : "ev",
+         "category_label" : "ระบบไฟฟ้า EV และกล่องควบคุม",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "both",
+         "id" : "VP-EV06",
+         "image" : "assets/img/parts/display.svg",
+         "image_alt" : "ภาพประกอบ จอมาตรวัด (เรือนไมล์) (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "display",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "จอมาตรวัด (เรือนไมล์)",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 5110,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "ev",
+         "category_label" : "ระบบไฟฟ้า EV และกล่องควบคุม",
+         "condition" : "มือสอง (ถอดจากรถ)",
+         "condition_code" : "used",
+         "fit" : "check",
+         "id" : "VP-EV07",
+         "image" : "assets/img/parts/battery.svg",
+         "image_alt" : "ภาพประกอบ แบตเตอรี่แรงดันสูง LFP ทั้งแพ็ก (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "battery",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "แบตเตอรี่แรงดันสูง LFP ทั้งแพ็ก",
+         "note" : "ถอดจากรถ ต้องตรวจสภาพแบต (SOH) และติดตั้งโดยอู่ EV เท่านั้น",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 106250,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "interior",
+         "category_label" : "ภายในและระบบความปลอดภัย",
+         "condition" : "ใหม่",
+         "condition_code" : "new",
+         "fit" : "check",
+         "id" : "VP-IN01",
+         "image" : "assets/img/parts/airbag.svg",
+         "image_alt" : "ภาพประกอบ ถุงลมนิรภัยพวงมาลัย (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "airbag",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ถุงลมนิรภัยพวงมาลัย",
+         "note" : "ติดตั้งโดยอู่เท่านั้น",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 3750,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "interior",
+         "category_label" : "ภายในและระบบความปลอดภัย",
+         "condition" : "ใหม่",
+         "condition_code" : "new",
+         "fit" : "check",
+         "id" : "VP-IN02",
+         "image" : "assets/img/parts/airbag.svg",
+         "image_alt" : "ภาพประกอบ ถุงลมนิรภัยฝั่งคอนโซล (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "airbag",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "ถุงลมนิรภัยฝั่งคอนโซล",
+         "note" : "ติดตั้งโดยอู่เท่านั้น",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 3750,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "interior",
+         "category_label" : "ภายในและระบบความปลอดภัย",
+         "condition" : "มือสอง (ถอดจากรถ)",
+         "condition_code" : "used",
+         "fit" : "check",
+         "id" : "VP-IN03",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ เบาะคนขับ (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "เบาะคนขับ",
+         "note" : "ถอดจากรถ",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 3750,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "interior",
+         "category_label" : "ภายในและระบบความปลอดภัย",
+         "condition" : "มือสอง (ถอดจากรถ)",
+         "condition_code" : "used",
+         "fit" : "check",
+         "id" : "VP-IN04",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ เบาะข้างคนขับ (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "เบาะข้างคนขับ",
+         "note" : "ถอดจากรถ",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 3750,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "interior",
+         "category_label" : "ภายในและระบบความปลอดภัย",
+         "condition" : "มือสอง (ถอดจากรถ)",
+         "condition_code" : "used",
+         "fit" : "check",
+         "id" : "VP-IN05",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ เบาะหลังพร้อมขายึด (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V1",
+            "V2"
+         ],
+         "name" : "เบาะหลังพร้อมขายึด",
+         "note" : "ถอดจากรถ",
+         "offers_compared" : 1,
+         "part_no" : "",
+         "price" : 2500,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2022,
+            2023,
+            2024
+         ]
+      },
+      {
+         "category" : "interior",
+         "category_label" : "ภายในและระบบความปลอดภัย",
+         "condition" : "ยืนยันสภาพก่อนชำระ",
+         "condition_code" : "unknown",
+         "fit" : "exact",
+         "id" : "VP-IN06",
+         "image" : "assets/img/parts/generic.svg",
+         "image_alt" : "ภาพประกอบ ผ้ายางปูพื้น V-II (ไม่ใช่ภาพถ่ายสินค้าจริง)",
+         "image_type" : "generic",
+         "models" : [
+            "V2"
+         ],
+         "name" : "ผ้ายางปูพื้น V-II",
+         "note" : "",
+         "offers_compared" : 1,
+         "part_no" : "TZ000001",
+         "price" : 810,
+         "side" : "—",
+         "stock" : "ต้องยืนยันสต็อก",
+         "years" : [
+            2024
+         ]
+      }
+   ],
+   "meta" : {
+      "brand" : "WE อะไหล่ NetaV",
+      "categories" : [
+         {
+            "count" : 16,
+            "id" : "light",
+            "label" : "ไฟหน้า ไฟท้าย และไฟสัญญาณ"
+         },
+         {
+            "count" : 47,
+            "id" : "body",
+            "label" : "ตัวถัง กันชน และชิ้นส่วนภายนอก"
+         },
+         {
+            "count" : 14,
+            "id" : "door",
+            "label" : "ประตู ฝาท้าย และกลไกประตู"
+         },
+         {
+            "count" : 7,
+            "id" : "glass",
+            "label" : "กระจก กระจกมองข้าง และกล้อง"
+         },
+         {
+            "count" : 19,
+            "id" : "brake",
+            "label" : "เบรกและเซ็นเซอร์"
+         },
+         {
+            "count" : 21,
+            "id" : "suspension",
+            "label" : "ช่วงล่าง ล้อ และส่งกำลัง"
+         },
+         {
+            "count" : 9,
+            "id" : "cooling",
+            "label" : "ระบายความร้อนและแอร์"
+         },
+         {
+            "count" : 7,
+            "id" : "ev",
+            "label" : "ระบบไฟฟ้า EV และกล่องควบคุม"
+         },
+         {
+            "count" : 6,
+            "id" : "interior",
+            "label" : "ภายในและระบบความปลอดภัย"
+         }
+      ],
+      "count" : 146,
+      "currency" : "THB",
+      "disclaimer" : "ราคาประมาณ ยืนยันราคาและสต็อกก่อนชำระ",
+      "price_basis" : "ราคาประมาณจากข้อเสนอผู้ขายช่วง ธ.ค. 2569",
+      "updated" : "2026-12-18"
+   }
+}
